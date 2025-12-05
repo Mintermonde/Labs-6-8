@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\h123\\source\\repos\\lab-21-11-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5901A0FD-BE0A-4F7F-95B0-2218DDEE3E27}|lab-21-11-2\\lab-21-11-2.csproj|c:\\users\\h123\\source\\repos\\lab-21-11-2\\lab-21-11-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5901A0FD-BE0A-4F7F-95B0-2218DDEE3E27}|lab-21-11-2\\lab-21-11-2.csproj|solutionrelative:lab-21-11-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\h123\\source\\repos\\lab-21-11-2\\lab-21-11-2\\Program.cs",
+              "RelativeDocumentMoniker": "lab-21-11-2\\Program.cs",
+              "ToolTip": "C:\\Users\\h123\\source\\repos\\lab-21-11-2\\lab-21-11-2\\Program.cs",
+              "RelativeToolTip": "lab-21-11-2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:25:11.758Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
