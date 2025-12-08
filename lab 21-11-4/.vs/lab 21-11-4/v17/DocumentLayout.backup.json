@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\h123\\source\\repos\\lab 21-11-4\\",
+  "WorkspaceRootPath": "C:\\Users\\h123\\Desktop\\labs\\lab 21-11-4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6C125241-2223-40C5-BA94-82AE7E620C8B}|lab 21-11-4\\lab 21-11-4.csproj|c:\\users\\h123\\source\\repos\\lab 21-11-4\\lab 21-11-4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C125241-2223-40C5-BA94-82AE7E620C8B}|lab 21-11-4\\lab 21-11-4.csproj|solutionrelative:lab 21-11-4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\h123\\Desktop\\labs\\lab 21-11-4\\lab 21-11-4\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lab 21-11-4\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C125241-2223-40C5-BA94-82AE7E620C8B}|lab 21-11-4\\lab 21-11-4.csproj|c:\\users\\h123\\source\\repos\\lab 21-11-4\\lab 21-11-4\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C125241-2223-40C5-BA94-82AE7E620C8B}|lab 21-11-4\\lab 21-11-4.csproj|solutionrelative:lab 21-11-4\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\h123\\Desktop\\labs\\lab 21-11-4\\lab 21-11-4\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lab 21-11-4\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,9 +24,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "employee.cs",
-              "DocumentMoniker": "C:\\Users\\h123\\source\\repos\\lab 21-11-4\\lab 21-11-4\\employee.cs",
+              "DocumentMoniker": "C:\\Users\\h123\\Desktop\\labs\\lab 21-11-4\\lab 21-11-4\\employee.cs",
               "RelativeDocumentMoniker": "lab 21-11-4\\employee.cs",
-              "ToolTip": "C:\\Users\\h123\\source\\repos\\lab 21-11-4\\lab 21-11-4\\employee.cs",
+              "ToolTip": "C:\\Users\\h123\\Desktop\\labs\\lab 21-11-4\\lab 21-11-4\\employee.cs",
               "RelativeToolTip": "lab 21-11-4\\employee.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -37,11 +37,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\h123\\source\\repos\\lab 21-11-4\\lab 21-11-4\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\h123\\Desktop\\labs\\lab 21-11-4\\lab 21-11-4\\Program.cs",
               "RelativeDocumentMoniker": "lab 21-11-4\\Program.cs",
-              "ToolTip": "C:\\Users\\h123\\source\\repos\\lab 21-11-4\\lab 21-11-4\\Program.cs",
+              "ToolTip": "C:\\Users\\h123\\Desktop\\labs\\lab 21-11-4\\lab 21-11-4\\Program.cs",
               "RelativeToolTip": "lab 21-11-4\\Program.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAgwDIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEoAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T07:39:38.571Z",
               "EditorCaption": ""

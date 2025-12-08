@@ -1,7 +1,48 @@
-﻿class Program
+﻿using System;
+
+class Program
 {
-    static void Main()
+    void DisplayEmployeeInfo(Employee[] staff)
     {
+        Console.WriteLine("Возраст и стаж (в днях):\n");
+
+        foreach (var e in staff)
+        {
+            int age = e.GetAgeYears();
+            int workDays = e.GetWorkDays();
+
+            Console.WriteLine(
+                $"Таб.№ {e.Id}, {e.FullName}\n" +
+                $"Должность: {e.Position}, пол: {e.Gender}\n" +
+                $"Возраст: {age} лет, стаж: {workDays} дней\n");
+        }
+    }
+
+    void DisplayPensioners(Employee[] staff)
+    {
+        Console.WriteLine("Сотрудники пенсионного возраста со стажем > 30 лет:\n");
+
+        foreach (var e in staff)
+        {
+            int age = e.GetAgeYears();
+            int workYears = e.GetWorkYears();
+
+            int pensionAge = (e.Gender == 'M') ? 60 : 55;
+            bool isPension = age >= pensionAge;
+            bool longWork = workYears > 30;
+
+            if (isPension && longWork)
+            {
+                Console.WriteLine(
+                    $"Таб.№ {e.Id}, {e.FullName}\n" +
+                    $"Должность: {e.Position}, оклад: {e.Salary}\n" +
+                    $"Возраст: {age} лет, стаж: {workYears} лет\n");
+            }
+        }
+    }
+
+        Program program = new Program();
+
         Employee[] staff =
         {
             new Employee
@@ -35,38 +76,6 @@
                 Salary = 62000m
             }
         };
-
-        Console.WriteLine("Возраст и стаж (в днях):\n");
-
-        foreach (var e in staff)
-        {
-            int age = e.GetAgeYears();
-            int workDays = e.GetWorkDays();
-
-            Console.WriteLine(
-                $"Таб.№ {e.Id}, {e.FullName}\n" +
-                $"Должность: {e.Position}, пол: {e.Gender}\n" +
-                $"Возраст: {age} лет, стаж: {workDays} дней\n");
-        }
-
-        Console.WriteLine("Сотрудники пенсионного возраста со стажем > 30 лет:\n");
-
-        foreach (var e in staff)
-        {
-            int age = e.GetAgeYears();
-            int workYears = e.GetWorkYears();
-
-            int pensionAge = (e.Gender == 'M') ? 60 : 55;
-            bool isPension = age >= pensionAge;
-            bool longWork = workYears > 30;
-
-            if (isPension && longWork)
-            {
-                Console.WriteLine(
-                    $"Таб.№ {e.Id}, {e.FullName}\n" +
-                    $"Должность: {e.Position}, оклад: {e.Salary}\n" +
-                    $"Возраст: {age} лет, стаж: {workYears} лет\n");
-            }
-        }
-    }
+        program.DisplayEmployeeInfo(staff);
+        program.DisplayPensioners(staff);
 }

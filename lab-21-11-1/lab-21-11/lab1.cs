@@ -2,9 +2,9 @@
 
 class Program
 {
-    static int[] RandomArray(int n)
+    private Random rnd = new Random();
+    int[] RandomArray(int n)
     {
-        Random rnd = new Random();
         int[] a = new int[n];
         for (int i = 0; i < n; i++)
         {
@@ -12,7 +12,7 @@ class Program
         }
         return a;
     }
-    static int SumArray(int[] arr)
+    int SumArray(int[] arr)
     {
         int sum = 0;
         for (int i = 0; i < arr.Length; i++)
@@ -21,13 +21,13 @@ class Program
         }
         return sum;
     }
-    static void Main()
+    void Main()
     {
         const int n = 10;
-        int[] arr1 = RandomArray(n); 
+        int[] arr1 = RandomArray(n);
         int[] arr2 = RandomArray(n);
         int[] arr3 = RandomArray(n);
-        int sum1 = SumArray(arr1); 
+        int sum1 = SumArray(arr1);
         int sum2 = SumArray(arr2);
         int sum3 = SumArray(arr3);
         Console.WriteLine("Сумма элементов массива 1: " + sum1);

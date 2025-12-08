@@ -2,7 +2,7 @@
 
 class Program
 {
-    static double[,] BuildMatrix(int n, int m)
+    double[,] BuildMatrix(int n, int m)
     {
         double[,] a = new double[n, m];
 
@@ -31,7 +31,7 @@ class Program
         }
         return a;
     }
-    static double[] MaxAbsByColumns(double[,] a)
+    double[] MaxAbsByColumns(double[,] a)
     {
         int n = a.GetLength(0);
         int m = a.GetLength(1);
@@ -49,7 +49,7 @@ class Program
         }
         return v;
     }
-    static double SumEvenIndexElements(double[] v)
+    double SumEvenIndexElements(double[] v)
     {
         double sum = 0.0;
         for (int i = 0; i < v.Length; i++)
@@ -60,7 +60,7 @@ class Program
         }
         return sum;
     }
-    static void Main()
+    void Run()
     {
         int n = 3, m = 4;
 
