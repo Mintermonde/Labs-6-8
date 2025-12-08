@@ -1,40 +1,31 @@
-﻿using System;
-
-class Program
+﻿double[] exp = new double[staff.Length];
+double sumExp = 0;
+for (int i = 0; i < staff.Length; i++)
 {
-    void CalculateAndDisplayExperience(Employee[] staff)
+    exp[i] = staff[i].GetExperienceYears();
+    sumExp += exp[i];
+}
+double avgExp = sumExp / staff.Length;
+Console.WriteLine("Средний стаж работы: {0:F2} лет\n", avgExp);
+
+Console.WriteLine("Сотрудники со стажем выше среднего:\n");
+
+for (int i = 0; i < staff.Length; i++)
+{
+    if (exp[i] > avgExp)
     {
-        double[] exp = new double[staff.Length];
-        double sumExp = 0;
-        for (int i = 0; i < staff.Length; i++)
-        {
-            exp[i] = staff[i].GetExperienceYears();
-            sumExp += exp[i];
-        }
-        double avgExp = sumExp / staff.Length;
-        Console.WriteLine("Средний стаж работы: {0:F2} лет\n", avgExp);
-
-        Console.WriteLine("Сотрудники со стажем выше среднего:\n");
-
-        for (int i = 0; i < staff.Length; i++)
-        {
-            if (exp[i] > avgExp)
-            {
-                Employee e = staff[i];
-                Console.WriteLine(
-                    $"ФИО: {e.LastName} {e.FirstName} {e.MiddleName}\n" +
-                    $"Должность: {e.Position}\n" +
-                    $"Пол: {e.Gender}\n" +
-                    $"Дата приёма: {e.HireDate:dd.MM.yyyy}\n" +
-                    $"Стаж: {exp[i]:F1} лет\n");
-            }
-        }
+        Employee e = staff[i];
+        Console.WriteLine(
+            $"ФИО: {e.LastName} {e.FirstName} {e.MiddleName}\n" +
+            $"Должность: {e.Position}\n" +
+            $"Пол: {e.Gender}\n" +
+            $"Дата приёма: {e.HireDate:dd.MM.yyyy}\n" +
+            $"Стаж: {exp[i]:F1} лет\n");
     }
+}
 
-        Program program = new Program();
-
-        Employee[] staff =
-        {
+Employee[] staff =
+{
             new Employee
             {
                 LastName = "Иванов",
@@ -63,5 +54,3 @@ class Program
                 HireDate = new DateTime(2012, 11, 25)
             }
         };
-        program.CalculateAndDisplayExperience(staff);
-    }

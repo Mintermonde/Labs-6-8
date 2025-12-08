@@ -1,6 +1,4 @@
-﻿using System;
-
-struct Employee
+﻿struct Employee
 {
     public string LastName;
     public string FirstName;  
