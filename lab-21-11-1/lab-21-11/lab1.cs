@@ -1,19 +1,24 @@
 ﻿Random rnd = new Random();
+
 int[] RandomArray(int n)
-
-int[] a = new int[n];
-for (int i = 0; i < n; i++)
 {
-    a[i] = rnd.Next(0, 51);
+    int[] a = new int[n];
+    for (int i = 0; i < n; i++)
+    {
+        a[i] = rnd.Next(0, 51);
+    }
+    return a;
 }
-return a;
 
-int sum = 0;
-for (int i = 0; i < arr.Length; i++)
+int SumArray(int[] arr)
 {
-    sum += arr[i];
+    int sum = 0;
+    for (int i = 0; i < arr.Length; i++)
+    {
+        sum += arr[i];
+    }
+    return sum;
 }
-return sum;
 
 const int n = 10;
 int[] arr1 = RandomArray(n);
