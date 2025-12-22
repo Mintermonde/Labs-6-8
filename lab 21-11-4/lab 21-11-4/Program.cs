@@ -1,4 +1,35 @@
-﻿Console.WriteLine("Возраст и стаж (в днях):\n");
+﻿Console.Write("Введите количество сотрудников: ");
+int n = int.Parse(Console.ReadLine()!);
+
+Employee[] staff = new Employee[n];
+
+for (int i = 0; i < n; i++)
+{
+    Console.WriteLine($"\nСотрудник #{i + 1}");
+
+    Console.Write("Табельный номер (Id): ");
+    staff[i].Id = int.Parse(Console.ReadLine()!);
+
+    Console.Write("ФИО целиком: ");
+    staff[i].FullName = Console.ReadLine()!;
+
+    Console.Write("Дата рождения (дд.ММ.гггг): ");
+    staff[i].BirthDate = DateTime.Parse(Console.ReadLine()!);
+
+    Console.Write("Пол (M/Ж): ");
+    staff[i].Gender = char.Parse(Console.ReadLine()!);
+
+    Console.Write("Дата приёма на работу (дд.ММ.гггг): ");
+    staff[i].HireDate = DateTime.Parse(Console.ReadLine()!);
+
+    Console.Write("Должность: ");
+    staff[i].Position = Console.ReadLine()!;
+
+    Console.Write("Оклад: ");
+    staff[i].Salary = decimal.Parse(Console.ReadLine()!);
+}
+
+Console.WriteLine("\nВозраст и стаж (в днях):\n");
 
 foreach (var e in staff)
 {
@@ -10,9 +41,8 @@ foreach (var e in staff)
         $"Должность: {e.Position}, пол: {e.Gender}\n" +
         $"Возраст: {age} лет, стаж: {workDays} дней\n");
 }
-    }
 
-        Console.WriteLine("Сотрудники пенсионного возраста со стажем > 30 лет:\n");
+Console.WriteLine("Сотрудники пенсионного возраста со стажем > 30 лет:\n");
 
 foreach (var e in staff)
 {
@@ -32,40 +62,6 @@ foreach (var e in staff)
     }
 }
 
-Employee[] staff =
-{
-            new Employee
-            {
-                Id = 1,
-                FullName = "Иванов Иван Иванович",
-                BirthDate = new DateTime(1960, 5, 10),
-                Gender = 'M',
-                HireDate = new DateTime(1990, 3, 1),
-                Position = "Инженер",
-                Salary = 60000m
-            },
-            new Employee
-            {
-                Id = 2,
-                FullName = "Петрова Анна Сергеевна",
-                BirthDate = new DateTime(1972, 9, 20),
-                Gender = 'F',
-                HireDate = new DateTime(2005, 7, 15),
-                Position = "Бухгалтер",
-                Salary = 55000m
-            },
-            new Employee
-            {
-                Id = 3,
-                FullName = "Сидоров Олег Павлович",
-                BirthDate = new DateTime(1958, 1, 3),
-                Gender = 'M',
-                HireDate = new DateTime(1988, 11, 5),
-                Position = "Мастер",
-                Salary = 62000m
-            }
-        };
-
 struct Employee
 {
     public int Id;
@@ -75,6 +71,7 @@ struct Employee
     public DateTime HireDate;
     public string Position;
     public decimal Salary;
+
     public int GetAgeYears()
     {
         DateTime today = DateTime.Today;
@@ -83,10 +80,12 @@ struct Employee
             years--;
         return years;
     }
+
     public int GetWorkDays()
     {
         return (DateTime.Today - HireDate.Date).Days;
     }
+
     public int GetWorkYears()
     {
         DateTime today = DateTime.Today;
@@ -96,3 +95,4 @@ struct Employee
         return years;
     }
 }
+

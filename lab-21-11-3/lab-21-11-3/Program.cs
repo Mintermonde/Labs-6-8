@@ -1,12 +1,42 @@
-﻿double[] exp = new double[staff.Length];
+﻿Console.Write("Введите количество сотрудников: ");
+int n = int.Parse(Console.ReadLine()!);
+
+Employee[] staff = new Employee[n];
+
+for (int i = 0; i < n; i++)
+{
+    Console.WriteLine($"\nСотрудник #{i + 1}");
+
+    Console.Write("Фамилия: ");
+    staff[i].LastName = Console.ReadLine()!;
+
+    Console.Write("Имя: ");
+    staff[i].FirstName = Console.ReadLine()!;
+
+    Console.Write("Отчество: ");
+    staff[i].MiddleName = Console.ReadLine()!;
+
+    Console.Write("Должность: ");
+    staff[i].Position = Console.ReadLine()!;
+
+    Console.Write("Пол (М/Ж): ");
+    staff[i].Gender = Console.ReadLine()!;
+
+    Console.Write("Дата приёма (дд.ММ.гггг): ");
+    staff[i].HireDate = DateTime.Parse(Console.ReadLine()!);
+}
+
+double[] exp = new double[staff.Length];
 double sumExp = 0;
+
 for (int i = 0; i < staff.Length; i++)
 {
     exp[i] = staff[i].GetExperienceYears();
     sumExp += exp[i];
 }
+
 double avgExp = sumExp / staff.Length;
-Console.WriteLine("Средний стаж работы: {0:F2} лет\n", avgExp);
+Console.WriteLine("\nСредний стаж работы: {0:F2} лет\n", avgExp);
 
 Console.WriteLine("Сотрудники со стажем выше среднего:\n");
 
@@ -24,37 +54,6 @@ for (int i = 0; i < staff.Length; i++)
     }
 }
 
-Employee[] staff =
-{
-            new Employee
-            {
-                LastName = "Иванов",
-                FirstName = "Иван",
-                MiddleName = "Иванович",
-                Position = "Инженер",
-                Gender = "М",
-                HireDate = new DateTime(2015, 3, 10)
-            },
-            new Employee
-            {
-                LastName = "Петрова",
-                FirstName = "Анна",
-                MiddleName = "Сергеевна",
-                Position = "Бухгалтер",
-                Gender = "Ж",
-                HireDate = new DateTime(2018, 7, 1)
-            },
-            new Employee
-            {
-                LastName = "Сидоров",
-                FirstName = "Олег",
-                MiddleName = "Павлович",
-                Position = "Менеджер",
-                Gender = "М",
-                HireDate = new DateTime(2012, 11, 25)
-            }
- };
-
 struct Employee
 {
     public string LastName;
@@ -63,6 +62,7 @@ struct Employee
     public string Position;
     public string Gender;
     public DateTime HireDate;
+
     public double GetExperienceYears()
     {
         DateTime now = DateTime.Today;

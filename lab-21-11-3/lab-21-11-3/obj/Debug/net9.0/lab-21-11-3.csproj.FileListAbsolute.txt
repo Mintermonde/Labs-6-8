@@ -20,3 +20,10 @@ C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\obj\Debug\net9.0\lab-21-11-3.
 C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\obj\Debug\net9.0\lab-21-11-3.dll
 C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\obj\Debug\net9.0\refint\lab-21-11-3.dll
 C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\obj\Debug\net9.0\lab-21-11-3.pdb
+C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\bin\Debug\net9.0\lab-21-11-3.exe
+C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\bin\Debug\net9.0\lab-21-11-3.deps.json
+C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\bin\Debug\net9.0\lab-21-11-3.runtimeconfig.json
+C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\bin\Debug\net9.0\lab-21-11-3.dll
+C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\bin\Debug\net9.0\lab-21-11-3.pdb
+C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\obj\Debug\net9.0\lab-21-11-3.genruntimeconfig.cache
+C:\Users\h123\Desktop\labs\lab-21-11-3\lab-21-11-3\obj\Debug\net9.0\ref\lab-21-11-3.dll

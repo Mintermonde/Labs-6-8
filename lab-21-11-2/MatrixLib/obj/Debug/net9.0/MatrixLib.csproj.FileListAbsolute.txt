@@ -1,0 +1,12 @@
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\bin\Debug\net9.0\MatrixLib.deps.json
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\bin\Debug\net9.0\MatrixLib.dll
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\bin\Debug\net9.0\MatrixLib.pdb
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\obj\Debug\net9.0\MatrixLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\obj\Debug\net9.0\MatrixLib.AssemblyInfoInputs.cache
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\obj\Debug\net9.0\MatrixLib.AssemblyInfo.cs
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\obj\Debug\net9.0\MatrixLib.csproj.CoreCompileInputs.cache
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\obj\Debug\net9.0\MatrixLib.sourcelink.json
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\obj\Debug\net9.0\MatrixLib.dll
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\obj\Debug\net9.0\refint\MatrixLib.dll
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\obj\Debug\net9.0\MatrixLib.pdb
+C:\Users\h123\Desktop\labs\lab-21-11-2\MatrixLib\obj\Debug\net9.0\ref\MatrixLib.dll

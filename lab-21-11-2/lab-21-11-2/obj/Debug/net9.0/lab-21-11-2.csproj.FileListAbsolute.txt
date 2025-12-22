@@ -27,3 +27,7 @@ C:\Users\h123\Desktop\labs\lab-21-11-2\lab-21-11-2\bin\Debug\net9.0\lab-21-11-2.
 C:\Users\h123\Desktop\labs\lab-21-11-2\lab-21-11-2\bin\Debug\net9.0\lab-21-11-2.pdb
 C:\Users\h123\Desktop\labs\lab-21-11-2\lab-21-11-2\obj\Debug\net9.0\lab-21-11-2.genruntimeconfig.cache
 C:\Users\h123\Desktop\labs\lab-21-11-2\lab-21-11-2\obj\Debug\net9.0\ref\lab-21-11-2.dll
+C:\Users\h123\Desktop\labs\lab-21-11-2\lab-21-11-2\bin\Debug\net9.0\MatrixLib.dll
+C:\Users\h123\Desktop\labs\lab-21-11-2\lab-21-11-2\bin\Debug\net9.0\MatrixLib.pdb
+C:\Users\h123\Desktop\labs\lab-21-11-2\lab-21-11-2\obj\Debug\net9.0\lab-21-11-2.csproj.AssemblyReference.cache
+C:\Users\h123\Desktop\labs\lab-21-11-2\lab-21-11-2\obj\Debug\net9.0\lab-21-1.69DC90C5.Up2Date
